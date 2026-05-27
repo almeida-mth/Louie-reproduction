@@ -36,9 +36,12 @@
 
 .sec-2 img{
     width:31%;
-    height: 12%;
+    height: 24%;
     object-fit: cover;
    padding-left:25px ;
    padding-top: 25px;
    
+}
+.colecao{
+    height: 147vh;
 }
